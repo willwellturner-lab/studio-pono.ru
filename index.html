@@ -434,6 +434,16 @@ p,li,h1,h2,h3,h4,h5,a,button{overflow-wrap:anywhere}
  .floating-book,.cookie-consent{transition:none}
 }
 
+
+/* FINAL REQUEST: header/menu scrolls away; booking button has no arrow */
+header,
+.reference-header {
+  position: static !important;
+  top: auto !important;
+  z-index: auto !important;
+}
+.floating-book-arrow { display: none !important; }
+
 </style></head><body>
 <header class="reference-header"><a class="logo" href="#top">П<span class="logo-o">О</span>НО<span class="logo-dot">.</span><small>ИСКУССТВО УХОДА ЗА ВОЛОСАМИ</small></a><nav class="reference-nav"><a href="#top">ГЛАВНАЯ</a><i>|</i><a href="#about">ОБО МНЕ</a><i>|</i><a href="#services">УСЛУГИ</a><i>|</i><a href="#training">ОБУЧЕНИЕ</a><i>|</i><i>|</i><a href="#works">РАБОТЫ</a><i>|</i><a href="#reviews">ОТЗЫВЫ</a><i>|</i><a href="#faq">ВОПРОСЫ</a><i>|</i><a href="#contacts">КОНТАКТЫ</a></nav><button aria-expanded="false" aria-label="Открыть меню" class="mobile-menu-trigger" id="menuOpen">МЕНЮ <span>☰</span></button></header>
 <nav aria-hidden="true" class="menu-overlay" id="menuOverlay"><button aria-label="Закрыть меню" class="menu-close" id="menuClose">×</button><div class="menu-items"><a href="#top">Главная</a><a href="#services">Услуги</a><a href="#training">Обучение</a><a href="#works">Работы</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></div><div class="menu-social"><a href="https://t.me/+79505368732" target="_blank">Telegram</a><a href="https://2gis.ru/ekaterinburg/search/салоны%20красоты/filters/sort%3Dopened_time/page/11/firm/70000001112395840/60.586744%2C56.829236?m=60.61642%2C56.839656%2F11" target="_blank">2ГИС</a></div></nav>
@@ -555,7 +565,7 @@ p,li,h1,h2,h3,h4,h5,a,button{overflow-wrap:anywhere}
 </footer>
 
 <a class="floating-book" href="https://dikidi.app/1428282" target="_blank" rel="noopener" aria-label="Записаться онлайн через Dikidi">
-  <span class="floating-book-mark" aria-hidden="true">✦</span><span>Записаться онлайн</span><span class="floating-book-arrow" aria-hidden="true">↗</span>
+  <span class="floating-book-mark" aria-hidden="true">✦</span><span>Записаться онлайн</span>
 </a>
 <aside class="cookie-consent" id="cookieConsent" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" aria-describedby="cookieDescription" hidden>
   <div class="cookie-lace" aria-hidden="true"></div>
