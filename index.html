@@ -509,6 +509,15 @@ header,
  .root-volume-bottom .root-price{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .root-volume-bottom .root-price span{max-width:none;flex:1 1 150px;line-height:1.4}
  .root-volume-bottom .root-price strong{flex:0 0 auto;white-space:nowrap;line-height:1.2}
+ /* Отделяем кнопку записи от прайса и центрируем её на мобильных экранах */
+ .services .container > .book-btn{
+  display:flex;
+  width:min(475px,100%);
+  margin:34px auto 0;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+ }
 }
 </style>
 
